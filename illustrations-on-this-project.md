@@ -56,6 +56,7 @@ b1~ b29的含义与c1~ c29的含义基本一致,唯一不同的是与区域Ri比
 用来描述当前区域的外观和几何特征(外观特征如颜色、纹理等，几何特征如大小、位置等)
 #### 各个特征值的含义    
 可以参考[DRFI模型property特征值计算参考的文献](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1541316&tag=1)
+
 p1：Ri标准化后所有点x坐标的平均值
 
 p2：Ri标准化后所有点y坐标的平均值
