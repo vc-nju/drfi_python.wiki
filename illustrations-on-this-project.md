@@ -26,12 +26,18 @@ pi和pj表示Ri和Rj的中间位置,σs用来调整权重,在论文中将σs设�
 
 4. c8:      衡量Ri中HSV直方图的分布
 
-5. c9~c11:  衡量Ri中L*a*b的平均值
+5. c9~c11:  衡量Ri中L* a *b的平均值
+[CIELab颜色模式](https://en.wikipedia.org/wiki/CIELAB_color_space)
 
-6. c12:     衡量Ri中L*a*b直方图的分布
+6. c12:     衡量Ri中L* a *b直方图的分布
 
 7. c13~c27: 衡量Ri中LM滤波器的绝对响应值
 
 8. c28:     衡量Ri中LM滤波器最大响应的直方图
+[LM滤波器介绍](http://www.robots.ox.ac.uk/~vgg/research/texclass/filters.html)
+   [LM论文](https://people.eecs.berkeley.edu/~malik/papers/MalikBLS.pdf)
 
-9. c29:     衡量Ri中LPB特征的直方图
+9. c29:     衡量Ri中LPB特征的直方图[LPB特征介绍](https://en.wikipedia.org/wiki/Local_binary_patterns)
+
+### **_Regional backgroundness descriptor_**:29维的特征向量
+#### 特征向量中每个特征值的计算方法
