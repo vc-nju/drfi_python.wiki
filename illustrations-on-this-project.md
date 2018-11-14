@@ -41,3 +41,5 @@ pi和pj表示Ri和Rj的中间位置,σs用来调整权重,在论文中将σs设�
 
 ### **_Regional backgroundness descriptor_**:29维的特征向量
 #### 特征向量中每个特征值的计算方法
+
+![](https://github.com/vc-nju/drfi_python/blob/master/backgroundness_descriptor.png)
