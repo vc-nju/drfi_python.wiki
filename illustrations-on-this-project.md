@@ -86,3 +86,9 @@ p33: LPB特征的方差
 p34: Ri标准化后的面积
 
 p35: 相邻区域标准化后的面积
+
+# PART TWO
+## 超像素区域（super pixel-region）和图像的过分割（oversegmentation）
+在DRFI的这篇文章里，超像素区域的含义和图像分割的方法主要参考的是 [基于图的图像分割方法](http://cs.brown.edu/people/pfelzens/papers/seg-ijcv.pdf)
+
+英文文献内容比较深，可以参考[中文阐释](https://blog.csdn.net/ttransposition/article/details/38024557)
