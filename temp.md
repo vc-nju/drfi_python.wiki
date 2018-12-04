@@ -1,7 +1,5 @@
 ```python
-`annFile='{}/annotations/instances_{}.json'.format(dataDir,dataType)
-coco=COCO(annFile)
-catIds = coco.getCatIds(catNms=['person','dog','skateboard']);
+
 
 def coco2pic(img, ann, k):
     plt.figure()
@@ -22,17 +20,18 @@ def coco2pic(img, ann, k):
         c += 3
     ax = plt.gca()
     ax.set_autoscale_on(False)
-    try:
-        p = PatchCollection(polygons, facecolor=colors, linewidths=0, alpha=1)
-        ax.add_collection(p)
-        path = './val_coco2pic/' + str(k) + '.png'
-        plt.savefig(path)
-    except ValueError:
-        pass
+    p = PatchCollection(polygons, facecolor=colors, linewidths=0, alpha=1)
+    ax.add_collection(p)
+    path = './val_coco2pic/' + str(k) + '.png'
+    plt.savefig(path)
+    print("got seg num {}".format(len(segs)))
 
 
 def get_anns():
-    #path = './val_coco2pic/1.png'
+    dataDir = 
+    dataType = 
+    annFile='{}/annotations/instances_{}.json'.format(dataDir,dataType)
+    coco=COCO(annFile)
     k = 0
     for i in range(1000):
         number = np.random.randint(139,581782)
@@ -40,20 +39,13 @@ def get_anns():
         try:
     	    img = coco.loadImgs(imgIds[np.random.randint(0,len(imgIds))])[0]
         except KeyError:
-            print("attention")
             continue
         I = io.imread(img['coco_url'])
-        #print(type(I))
         annIds = coco.getAnnIds(imgIds=img['id'], iscrowd=0)
         anns = coco.loadAnns(annIds)
-        t = anns[0]['segmentation']
-        import pickle
-        with open("data", "wb+") as file:
-             pickle.dump([I, t] ,file)
         # cv2.fillConvexPoly(I, t, (255, 255, 255))
         _path = './val_origin/' + str(k) + '.jpg'
         cv2.imwrite(_path, I)
-        #print(anns)
         #path = './val_coco2pic/' + str(i) + '.png'
         #coco2pic(I,anns,path)
         coco2pic(I,anns,k)
@@ -64,5 +56,5 @@ def get_anns():
 
 if __name__ == '__main__':
     get_anns()
-`
+
 ```
