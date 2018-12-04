@@ -1,3 +1,4 @@
+```python
 `annFile='{}/annotations/instances_{}.json'.format(dataDir,dataType)
 coco=COCO(annFile)
 catIds = coco.getCatIds(catNms=['person','dog','skateboard']);
@@ -64,3 +65,4 @@ def get_anns():
 if __name__ == '__main__':
     get_anns()
 `
+```
